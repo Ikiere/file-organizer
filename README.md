@@ -18,7 +18,7 @@ This Python script automatically organizes your files based on age:
 ## 📦 Installation
 ```bash
 # Clone the repository
-git clone https://github.com/ikiere/clean.git
+git clone https://github.com/Ikiere/file-organizer.git
 
 # Run the script
 python clean.py
